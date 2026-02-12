@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Madina-Projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+
+<header>
+    <h1>Madina</h1>
+    <p>My resume web-site</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a class="active" href="projects.html">Projects</a></li>
+        <li><a href="contacts.html">Contacts</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Calculator</h3>
+        <p>Enter two numbers and choose an operation.</p>
+
+        <div id="calculator">
+            <p>
+                <input type="number" id="num1" placeholder="First number">
+                <input type="number" id="num2" placeholder="Second number">
+            </p>
+
+            <p>
+                <button onclick="addNumbers()">+</button>
+                <button onclick="subtractNumbers()">-</button>
+                <button onclick="multiplyNumbers()">*</button>
+                <button onclick="divideNumbers()">/</button>
+                <button onclick="powerNumbers()">**</button>
+                <button onclick="clearAll()">Clear</button>
+            </p>
+
+            <h3 id="result"></h3>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>LEGO Robotics project: VEX GO</h3>
+        <p>
+            Designed and programmed LEGO robots using the VEX GO platform.
+            The robots were built to complete movement-based tasks and follow
+            predefined paths using basic programming logic.
+        </p>
+        <ul>
+            <li>Designed robot structure and mechanical components</li>
+            <li>Programmed movement sequences and sensor-based actions</li>
+            <li>Tested and optimized robot performance</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Arduino team project - Sound distance detection</h3>
+        <p>
+            Worked in a team to develop a sound-based distance detection system
+            using Arduino components. The goal was to measure sound levels
+            and analyze their behavior at different distances.
+        </p>
+        <ul>
+            <li>Used Arduino board and sensors</li>
+            <li>Collected and analyzed sound data</li>
+            <li>Collaborated in a team environment</li>
+            <li>Presented results and technical findings</li>
+        </ul>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2024 Madina. All rights reserved. <a href="credits.html">Credits</a></p>
+</footer>
+
+<script src="script.js"></script>
+
+</div>
+</body>
+</html>
+
